@@ -324,6 +324,11 @@ applicable multiplier, with the personal bonus belonging to its source.
 凯尔希·思衡托 S2 uses its mixed attack/heal target condition for automatic activation: either an injured, healable ally
 or a selectable enemy in its expanded running range; operation cooldown and other controls still apply (§28.10).
 
+### 萨卡兹悖谬暴虐兵长 — 暴击
+
+[PRTS 暴击](https://prts.wiki/w/萨卡兹悖谬暴虐兵长) includes the target and its four neighbours.
+`hitOut` scales the primary attack. `dealt` consumes the one-shot effect and deals separate splash damage.
+
 ### Enemy passengers (§32.14.4, #564)
 
 伊利昂的木驮兽 / “越长尘” load up to 5 / 4 non-leader, non-machine ground enemy units within 0.5 tiles

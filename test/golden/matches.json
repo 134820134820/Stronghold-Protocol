@@ -1623,7 +1623,7 @@
       "combat": "client",
       "boost": null,
       "setup": {"stageId":"act1autochess_m03","bossId":"boss_7","hiddenBossId":"boss_10","factions":["ELEMENT","INVISIBLE","REFLECTION"]},
-      "end": {"victory":true,"roundsPassed":14,"hiddenReached":false,"hiddenCleared":false,"reason":"victory","teamLp":59,"bossPoolLeft":0,"virtualMs":116900},
+      "end": {"victory":true,"roundsPassed":14,"hiddenReached":false,"hiddenCleared":false,"reason":"victory","teamLp":59,"bossPoolLeft":0,"virtualMs":118400},
       "rng": {"setup":25,"shop":1078,"waves":0,"draft":34,"bots":22011,"meta":33},
       "errors": {"engine":0,"logged":0,"sim":0,"dispatcher":0},
       "rounds": [
@@ -1657,7 +1657,7 @@
         {
           "round": 8,
           "h_0": [1,31,14,2,2,5,7,"2a910a62",182,"arcaneShip 0/2, deputShip 1/2, emptyShip 1/2, kazimierzShip 0/8, kjeragShip 0/29, miraShip 0/10, preciShip 1/14, raidShip 0/7, siracusaShip 0/6, swiftShip 1/57, victoriaShip 1/65, visiShip 1/42",18,18,0,69],
-          "ai_0": [1,28,12,0,0,4,8,"f0f583b5",12,"kjeragShip 0/2, sargonShip 0/8, siracusaShip 1/6, soloShip 1/6, steadShip 0/2, suntShip 1/0, swiftShip 0/6",18,18,0,62]
+          "ai_0": [1,28,12,0,0,4,8,"e1589a6e",12,"kjeragShip 0/2, sargonShip 0/8, siracusaShip 1/6, soloShip 1/6, steadShip 0/2, suntShip 1/0, swiftShip 0/6",17,18,1,62]
         },
         {
           "round": 9,
@@ -1696,7 +1696,7 @@
           "title": {"id":"comment_1","name":"卫戍之星","picId":"comment_icon_1","text":"对敌方领袖造成伤害最高（仅胜利时）"},
           "trophies": 4,
           "reward": 400,
-          "stats": {"activatedLayers":399,"bossDamage":908849,"dmgDealt":4132358,"gold":163,"itemsEquipped":25,"kills":294,"leaks":0,"lpLost":0,"merges":7,"perfectRounds":13,"refreshes":72},
+          "stats": {"activatedLayers":399,"bossDamage":908849,"dmgDealt":4166918,"gold":163,"itemsEquipped":25,"kills":295,"leaks":0,"lpLost":0,"merges":7,"perfectRounds":13,"refreshes":72},
           "lineup": ["6_08_a@12,7[2_03_e_a+2_03_e_b]","6_16_a@11,7","6_01_b@11,8","1_17_b@10,5","6_12_b@10,6","4_07_b@10,7[4_09_e_b+3_09_e_b]","6_07_b@10,8[3_09_e_b+6_01_e_a]","6_diy1_a@9,6[3_09_e_a]"],
           "bonds": ["arcaneShip 1/32","deputShip 0/2","emptyShip 1/2","kazimierzShip 0/16","kjeragShip 0/37","miraShip 0/10","preciShip 2/31","raidShip 0/7","siracusaShip 0/6","suntShip 2/0","swiftShip 0/78","victoriaShip 1/240","visiShip 1/94"]
         },
@@ -1710,7 +1710,7 @@
           "title": {"id":"comment_3","name":"坚若磐石","picId":"comment_icon_3","text":"目标生命值损失最少"},
           "trophies": 4,
           "reward": 400,
-          "stats": {"activatedLayers":273,"bossDamage":666151,"dmgDealt":3656399,"gold":143,"itemsEquipped":4,"kills":295,"leaks":5,"lpLost":0,"merges":6,"perfectRounds":12,"refreshes":53},
+          "stats": {"activatedLayers":273,"bossDamage":666151,"dmgDealt":3633113,"gold":143,"itemsEquipped":4,"kills":294,"leaks":6,"lpLost":0,"merges":6,"perfectRounds":11,"refreshes":53},
           "lineup": ["6_18_a@11,7","6_05_a@11,8","5_20_a@10,6","1_08_b@10,7","3_18_b@10,8","2_16_b@9,7[4_06_e_a]","4_16_b@9,8","3_18_b@9,9"],
           "bonds": ["arcaneShip 0/14","kjeragShip 0/2","sargonShip 0/8","siracusaShip 2/201","soloShip 1/6","steadShip 0/2","suntShip 2/0","swiftShip 1/66"]
         }
