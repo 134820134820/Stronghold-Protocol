@@ -525,6 +525,12 @@ A caster facing out of the field lands the unit on his own tile (tested in-game)
 redeployment, a special unit retained by the previous cast counts for 视界 until that cast expires.
 [PRTS skill and module notes](https://m.prts.wiki/w/引星棘刺)
 
+### 精准狙击镜
+
+`act1autochess_acarm063_buff` negates `CheckDistance` before `DamageScale`.
+[PRTS 装备数据库](https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/装备数据库) places equal distances inside the radius.
+[ASSUMED] The earlier seasons use the same boundary. Each grade keeps its own `damage_scale`.
+
 ### Regulation Nymph fear garrison
 
 The enemy-status garrison event reads `check_ab_flag`: 16 means freeze, 33 means fear. Regulation Nymph's

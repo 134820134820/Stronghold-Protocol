@@ -919,14 +919,15 @@ const BY_BUFF = {
  * (DEFAULT_ITEM_KEYS); the buff and fx labels inside keep that key (golden digests hash them).
  */
 const BY_EFFECT = {
-  // 精准狙击镜 (chess_item_3_02_e): damage ×damage_scale against targets ≥ radius tiles away
+  // 精准狙击镜 (chess_item_3_02_e): PRTS 规程/装备数据库: centre distance must exceed radius.
+  // [ASSUMED] The earlier seasons use the same boundary for this effect.
   eff_acarm063(battle, u, rec, S) {
     const p = bp(rec, 'act1autochess_equip_acarm063_global_buff');
     if (!p) return;
     const r = num(p.radius, 3), sc = num(p.damage_scale, 1);
     S.on('hit', (c) => {
       if (c.source !== u || !c.target || c.target.side !== 'enemy' || c.dmg.type === 'element') return;
-      if (hypot(c.target.x - u.x, c.target.y - u.y) >= r - 1e-6) c.dmg.mul *= sc;
+      if (hypot(c.target.x - u.x, c.target.y - u.y) > r) c.dmg.mul *= sc;
     });
   },
   // 炎国短刀 (chess_item_3_04_e): each skill activation +atk (≤ atk_buff_cnt stacks) — one 直接乘算 bonus of atk × stacks

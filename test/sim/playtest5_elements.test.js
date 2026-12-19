@@ -225,7 +225,7 @@ test('the user\'s pairing: a real 深巡 (garrison "攻击海怪敌人时攻击�
   approx(hp1 - e.hp, ELEMENT.burn.enemy.elemDamage, 1e-9, 'the burst is 无来源: 7000');
 });
 
-test('精准狙击镜 (×damage_scale at ≥ 3 tiles) boosts its carrier\'s hits, never the burst it causes', () => {
+test('精准狙击镜 (×damage_scale beyond 3 tiles) boosts its carrier\'s hits, never the burst it causes', () => {
   const op = chessRec({ id: 't_op', profession: 'SNIPER', stats: { atk: 0, maxHp: 1e6, def: 0, res: 0, blockCnt: 0 }, skill: null });
   const h = makeBattle({
     defs: { chess: { t_op: op }, enemies: { enemy_dummy: dummy() } }, units: [{ chessId: 't_op', row: 10, col: 3, items: ['chess_item_3_02_e_a'] }],

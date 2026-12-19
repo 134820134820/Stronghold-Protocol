@@ -801,12 +801,12 @@
       "killed": 6,
       "total": 6,
       "unspawned": 0,
-      "bossHpLeft": 4795607,
+      "bossHpLeft": 4795638,
       "rngDraws": 661,
       "errors": {"count":0,"kinds":[]},
       "players": {
         "p1": {"killed":6,"total":6,"perfect":true,"leaks":0,"leaksUncounted":0,"coins":0,"dmg":1241878,"bossDmg":509715,"heal":28731,"deaths":0,"layerGains":{}},
-        "p2": {"killed":0,"total":0,"perfect":true,"leaks":0,"leaksUncounted":0,"coins":0,"dmg":833057,"bossDmg":294678,"heal":26895,"deaths":0,"layerGains":{}}
+        "p2": {"killed":0,"total":0,"perfect":true,"leaks":0,"leaksUncounted":0,"coins":0,"dmg":832964,"bossDmg":294647,"heal":26895,"deaths":0,"layerGains":{}}
       },
       "units": [
         ["p1",1,"op","chess_char_6_03_b",2,"none",4733.52,1,20,0,772,206,1599,8,1],
@@ -828,7 +828,7 @@
         ["p2",17,"op","chess_char_6_13_b",1,"uniequip_002_angel2",3105.48,1,19,0,301723,5470,739,134,3],
         ["p2",18,"op","chess_char_6_14_b",2,"uniequip_002_lumen",2695.24,1,13,0,0,0,4988,94,1],
         ["p2",19,"op","chess_char_6_15_b",2,"uniequip_002_slent2",2968.33,1,15,0,729,0,729,25,2],
-        ["p2",20,"op","chess_char_5_02_b",2,"uniequip_002_pasngr",2163.58,1,17,1,152339,0,0,54,5],
+        ["p2",20,"op","chess_char_5_02_b",2,"uniequip_002_pasngr",2163.58,1,17,1,152246,0,0,54,5],
         ["p2",21,"op","chess_char_5_03_b",2,"uniequip_002_blaze2",2111.44,1,8,0,0,0,0,0,0],
         ["p2",22,"op","chess_char_5_06_b",2,"uniequip_002_glady",3348.89,1,11,0,517,0,0,10,1],
         ["-","~1","device","trap_1105_accrate",null,null,100,1,1,0,0,0,0,0,null],
@@ -848,15 +848,15 @@
       "enemies": {
         "enemy_1433_dsbasi_2": [4,4,0,794,22800],
         "enemy_9007_acelem": [2,2,0,0,72000],
-        "enemy_9017_achunt_2": [1,0,0,26497,804393],
-        "enemy_9018_actrpa": [1,0,0,6861,441941],
-        "enemy_9019_actrpb": [1,0,0,10775,312877],
-        "enemy_9020_actrpc": [1,0,0,7275,420924]
+        "enemy_9017_achunt_2": [1,0,0,26497,804362],
+        "enemy_9018_actrpa": [1,0,0,6861,441926],
+        "enemy_9019_actrpb": [1,0,0,10775,312846],
+        "enemy_9020_actrpc": [1,0,0,7275,420908]
       },
       "hooks": [1,49,6000,1222,1222,3510,6490,3882,10,14,98,92,114,51950,579,2,10,0,1,10,0,1,38],
       "events": {"atk":1565,"cast":17,"deploy":33,"die":14,"dmg":5853,"engage":17,"fx":2577,"heal":656,"rate":104,"skill":190,"spawn":45,"status":652},
       "fx": {"achuntHit":1326,"airstrike":37,"anchor":4,"aoe":91,"beam":24,"burst":1,"charge":7,"copy":5,"dash":12,"displace":1,"dodge":38,"dp":1,"drone":234,"droneLock":33,"drones":3,"explode":24,"extraAttack":15,"firewall":1,"lightning":53,"link":597,"phase":13,"pull":1,"rockslide":15,"shieldBreak":23,"steal":3,"storm":5,"tide":4,"tornado":1,"tornadoPulse":5},
-      "snaps": "f344ab2c 6768613e 6127b8de 43db7588 333ac6e1 28c6da1f bc5f2ffe 218977d9 d7267628 a1645b07 bbb95d8a 4abc8a88 62b38258 acb9e0ef 9e867b49 bedbb7d8 5f9417d5 13e8dd06 56b22187 be921754"
+      "snaps": "8007ddd1 41ba8a9d 7ab01406 4e09176c 3e08cb60 4bc4db36 b449a472 61a1178c 3483eda2 ef968287 8e0b0f02 27f55509 3b226255 13b9d4e0 c4a30f39 d4486aa1 fe9187d4 471a0f34 ca9fcaa1 6ebd2e7c"
     },
     "hidden-boss_9-solo": {
       "about": "假想敌：铳 solo pool 2800000: chess_char_5_08_b chess_char_5_11_b chess_char_5_13_b chess_char_5_14_b chess_char_5_07_b chess_char_5_09_b chess_char_5_10_b chess_char_5_12_b chess_char_5_15_b chess_char_5_16_b token_10032_jesca2_jckshd",

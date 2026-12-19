@@ -148,14 +148,15 @@ test('叙拉古正装: allies on the two tiles beside the carrier (perpendicular
   }
 });
 
-test('精准狙击镜: damage ×1.3 / ×1.5 against targets ≥ 3 tiles away', () => {
+test('精准狙击镜: damage ×1.3 / ×1.5 only beyond 3 tiles', () => {
   for (const [id, sc] of [[A('3_02'), 1.3], [B('3_02'), 1.5]]) {
-    const h = fight({ units: [{ chessId: 't_op', row: 10, col: 3, items: [id] }], foes: [[10, 6], [10, 5]] });
+    const h = fight({ units: [{ chessId: 't_op', row: 10, col: 3, items: [id] }], foes: [[10, 5], [10, 6], [10, 7]] });
     h.step(1);
     const u = h.unit('t_op');
-    const [far, near] = [h.b.enemies.find((e) => e.x === 6), h.b.enemies.find((e) => e.x === 5)];
-    close(hitTrue(h, u, far, 1000), 1000 * sc, `${id} far`);
-    close(hitTrue(h, u, near, 1000), 1000, `${id} near`);
+    for (const distance of [2, 3, 4]) {
+      const target = h.b.enemies.find((e) => e.x === u.x + distance);
+      close(hitTrue(h, u, target, 100), distance === 4 ? 100 * sc : 100, `${id} at ${distance} tiles`);
+    }
     cover(id);
   }
 });
