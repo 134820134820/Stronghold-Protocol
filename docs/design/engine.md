@@ -531,6 +531,11 @@ The enemy-status garrison event reads `check_ab_flag`: 16 means freeze, 33 means
 `garrison_99_a/b` grants active Swift 4/8 layers on a new fear entry inside her attack range, capped at 20/40
 per battle. Refreshing an existing fear, freezing an enemy, or fearing an enemy outside her range grants nothing.
 
+### 坚守 — retaliation
+
+`act1autochess_bond_eff_stead[ex]` creates `weak[limit]` before `FixedValueDamage`.
+The first retaliation uses the target's updated damage taken multiplier. Refreshing the same debuff does not stack it.
+
 ### Bonds without layers
 
 `DataSource.rawBond(id)` resolves the active content set’s bond metadata. In 规程 (`config.version.family ===

@@ -199,8 +199,8 @@
         "enemy_2034_sythef": [1,1,0,38,7200],
         "enemy_9036_acweb": [1,1,0,0,18000]
       },
-      "hooks": [1,64,2825,347,347,625,632,232,50,50,46,44,0,11372,228,32,49,0,1,51,0,0,5],
-      "events": {"atk":374,"bounty":7,"cast":1,"deploy":12,"die":50,"dmg":632,"engage":8,"fx":9,"heal":232,"rate":79,"skill":90,"spawn":64,"status":134},
+      "hooks": [1,64,2825,347,347,625,632,232,50,50,46,44,0,11372,229,32,49,0,1,51,0,0,5],
+      "events": {"atk":374,"bounty":7,"cast":1,"deploy":12,"die":50,"dmg":632,"engage":8,"fx":9,"heal":232,"rate":79,"skill":90,"spawn":64,"status":135},
       "fx": {"dodge":5,"revive":1,"stone":1,"summon":2},
       "snaps": "7a6a84c7 04575495 455028a7 6b94b014 c769b5e0 3ee0fa8a 8b2d833f e20aebca cdfd4425 131c0eca"
     },
