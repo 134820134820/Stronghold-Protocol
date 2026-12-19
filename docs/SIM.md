@@ -977,6 +977,9 @@ the expected damage leaves out 屏障吸收 and the other 后置增益, the numb
 HP change); a yellow MISS uses the amount left at the dodging effect's position. `onApplied` runs after successful settlement and fatal/kill processing; a fully absorbed/cancelled hit
 does not call it. Legacy `damaged` also includes zero values and HP loss, so it is not a universal success event.
 
+圣聆初雪 checks the enemy source of incoming damage for `untargetable`, `invulnerable` and effective
+stealth before applying 寒冷. A revealed attacker can receive 寒冷.
+
 Object healing defaults to `mode: 'heal'`; `regen` bypasses healing modifiers and retains regen notifications;
 `restore` bypasses healing modifiers, heal events, healing statistics and overheal conversion. Prefer HP-regeneration
 buffs for regeneration attributes. Healing emits `hpChanged` only for actual HP restoration; ordinary healing

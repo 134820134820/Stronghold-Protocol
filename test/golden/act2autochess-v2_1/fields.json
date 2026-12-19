@@ -578,8 +578,8 @@
         "enemy_2016_csphtm": [2,2,0,68171,1560000],
         "enemy_2017_csphts": [10,9,0,3468,401517]
       },
-      "hooks": [1,56,3775,750,742,1747,2034,3239,26,39,54,47,100,29239,638,30,20,0,1,24,0,14,100],
-      "events": {"atk":807,"cast":34,"deploy":36,"die":39,"dmg":1838,"engage":20,"fx":599,"heal":124,"rate":88,"skill":101,"spawn":47,"status":428},
+      "hooks": [1,56,3775,750,742,1747,2034,3239,26,39,54,47,100,29239,637,30,20,0,1,24,0,14,100],
+      "events": {"atk":807,"cast":34,"deploy":36,"die":39,"dmg":1838,"engage":20,"fx":599,"heal":124,"rate":86,"skill":101,"spawn":47,"status":426},
       "fx": {
         "airstrike": 28,
         "aoe": 1,
@@ -621,7 +621,7 @@
         "tide": 3,
         "wanted": 4
       },
-      "snaps": "01acfbbf 744a204a 2aa638b8 97450d3b 4ba09a24 c0507e5a c363d9a8 99979023 db9582de d349cb47 925924bf 61b49dac 8eb5558c"
+      "snaps": "01acfbbf 744a204a 2aa638b8 97450d3b 4ba09a24 c0507e5a c363d9a8 99979023 3a2b8979 575d3c0c d89142dc 2c23308f 03597f23"
     },
     "boss-boss_5-solo": {
       "about": "卢西恩，“猩红血钻” solo pool 780000: chess_char_5_08_b chess_char_6_19_b chess_char_5_01_b chess_char_5_05_b chess_char_5_06_b chess_char_5_07_b chess_char_6_20_b chess_char_5_02_b chess_char_5_03_b chess_char_5_04_b",

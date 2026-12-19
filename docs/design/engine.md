@@ -525,6 +525,11 @@ A caster facing out of the field lands the unit on his own tile (tested in-game)
 redeployment, a special unit retained by the previous cast counts for 视界 until that cast expires.
 [PRTS skill and module notes](https://m.prts.wiki/w/引星棘刺)
 
+### 圣聆初雪 — 圣山的祝福
+
+`sbell2_t2[hit_cold]` rejects `TARGET_FREE`, `INVINCIBLE` and `INVISIBLE` on the modifier source.
+Use `enemyStealthed` so a reveal or a block suppresses the stealth check. Snow and skill hits have separate triggers.
+
 ### Regulation Nymph fear garrison
 
 The enemy-status garrison event reads `check_ab_flag`: 16 means freeze, 33 means fear. Regulation Nymph's

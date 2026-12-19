@@ -2824,21 +2824,21 @@
       "rngDraws": 29,
       "errors": {"count":0,"kinds":[]},
       "players": {
-        "p1": {"killed":1,"total":134,"perfect":false,"leaks":133,"leaksUncounted":0,"coins":2,"dmg":318483,"bossDmg":0,"heal":7843,"deaths":25,"layerGains":{"swiftShip":8}}
+        "p1": {"killed":1,"total":134,"perfect":false,"leaks":133,"leaksUncounted":0,"coins":2,"dmg":303540,"bossDmg":0,"heal":7444,"deaths":25,"layerGains":{"swiftShip":8}}
       },
       "units": [
-        ["p1",1,"op","chess_char_6_03_b",1,"uniequip_002_yu",0,0,3,1,28399,10505,1144,4,1],
+        ["p1",1,"op","chess_char_6_03_b",1,"uniequip_002_yu",0,0,3,1,19726,10318,957,4,1],
         ["p1",2,"op","chess_char_6_15_a",1,null,0,0,77,0,10551,5137,284,11,0],
         ["p1",3,"op","chess_char_6_19_a",1,null,0,0,4,0,10256,2385,0,9,0],
         ["p1",4,"op","chess_char_6_17_a",1,null,0,0,154,0,51369,9645,0,20,4],
-        ["p1",5,"op","chess_char_6_14_a",1,null,0,0,64,0,0,4672,1696,4,0],
+        ["p1",5,"op","chess_char_6_14_a",1,null,0,0,64,0,0,4062,1085,3,0],
         ["p1",6,"op","chess_char_6_16_a",1,null,2499.2,1,166,0,8412,8796,583,14,1],
         ["p1",7,"op","chess_char_6_18_a",1,null,0,0,105,0,412,2512,0,1,0],
-        ["p1",8,"op","chess_char_6_20_a",1,null,0,0,162,0,0,8054,2896,5,0],
+        ["p1",8,"op","chess_char_6_20_a",1,null,0,0,162,0,0,8453,3294,6,0],
         ["p1",9,"op","chess_char_6_01_b",1,"uniequip_002_lemuen",0,0,10,0,20693,2215,570,8,1],
         ["p1",10,"op","chess_char_6_02_b",1,"uniequip_002_sbell2",0,0,11,0,70927,4251,44,0,0],
         ["p1",11,"op","chess_char_6_04_b",1,"none",1614.8,1,167,0,0,7717,627,0,0],
-        ["p1",12,"op","chess_char_6_05_b",1,"uniequip_004_pasngr",0,0,2,0,117465,1751,0,19,1],
+        ["p1",12,"op","chess_char_6_05_b",1,"uniequip_004_pasngr",0,0,2,0,111194,1751,0,18,1],
         ["p1",13,"token","token_10017_skadi2_dedant",null,null,100,0,13,0,0,0,0,0,null],
         ["p1","~1","token","token_10017_skadi2_dedant",null,null,100,0,66,0,0,0,0,0,null],
         ["p1","~2","token","token_10017_skadi2_dedant",null,null,100,0,149,0,0,0,0,0,null],
@@ -2847,19 +2847,19 @@
       "enemies": {
         "enemy_10031_cnvsld": [1,1,0,674,26748],
         "enemy_1010_demon_2": [1,0,1,0,9832],
-        "enemy_10122_uacann_2": [39,0,39,57573,49902],
-        "enemy_1062_rager_2": [1,0,1,1916,35060],
-        "enemy_1169_duphlx_2": [1,0,1,143,20881],
+        "enemy_10122_uacann_2": [39,0,39,58260,49902],
+        "enemy_1062_rager_2": [1,0,1,1916,34139],
+        "enemy_1169_duphlx_2": [1,0,1,143,13130],
         "enemy_1209_sfden": [1,0,1,0,0],
-        "enemy_1267_nhpbr_2": [87,0,87,7336,191059],
+        "enemy_1267_nhpbr_2": [87,0,87,6249,184788],
         "enemy_1305_mhslim": [1,0,1,0,0],
         "enemy_1439_dslntf": [1,0,1,0,0],
         "enemy_2034_sythef_2": [1,0,1,0,0]
       },
-      "hooks": [1,167,6688,239,239,543,551,1381,26,164,8,8,5,4747,436,17,134,133,1,27,1,2,0],
-      "events": {"atk":312,"bounty":1,"cast":2,"deploy":33,"die":31,"dmg":542,"engage":8,"fx":197,"heal":22,"layer":1,"leak":133,"rate":81,"skill":16,"spawn":150,"status":475},
-      "fx": {"blessing":1,"blink":2,"burst":2,"camouflage":2,"displace":1,"explode":85,"garrison":1,"garrisonGrant":2,"link":1,"snow":8,"sunBurst":3,"talent":2,"telegraph":2,"zone":85},
-      "snaps": "f9811665 f09890f0 74d94806 62da0460 ebfade4b cb4e1724 62b280bc df4c1514 de17ae67 873dc96f e8570af6 2174e654 ba52834f ab2d40f0 e08942b9 758e9eaf 44d95c7e b2bf063e fd78f54f 7206f460 0638661e e38132f8 0aa69266"
+      "hooks": [1,167,6688,233,233,539,545,1379,26,164,8,8,5,4664,418,17,134,133,1,27,1,1,0],
+      "events": {"atk":301,"bounty":1,"cast":2,"deploy":33,"die":31,"dmg":536,"engage":8,"fx":202,"heal":22,"layer":1,"leak":133,"rate":67,"skill":16,"spawn":150,"status":442},
+      "fx": {"blessing":1,"blink":2,"burst":1,"camouflage":2,"displace":1,"explode":88,"garrison":1,"garrisonGrant":2,"link":1,"snow":8,"sunBurst":3,"talent":2,"telegraph":2,"zone":88},
+      "snaps": "f9811665 f09890f0 74d94806 ef0d4a2a 72c6b876 1a7ad73d ff8af48d 19120c5b 6d914ba9 bea228d8 3fc3b911 ee598e82 d6ea9085 efc4badc 7e3b6552 646ff2e0 84e22df8 1c76c7d9 0f6900eb 51ec97cf 7837f975 e930d227 28956ae7"
     },
     "roster-047": {
       "about": "pass 2 band 7: chess_char_6_06_b chess_char_6_15_b chess_char_6_07_b chess_char_6_17_b chess_char_6_08_b chess_char_6_09_b chess_char_6_11_b chess_char_6_12_b chess_char_6_13_b chess_char_6_14_b chess_char_6_16_b chess_char_6_18_b token_10030_mlyss_wtrman",
