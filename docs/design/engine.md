@@ -480,6 +480,12 @@ Source: pinned levels `6f63c14e` and official client `26-11-06-12-42-25-70182449
 [field receipt](../research/regulation-map09-20261112.json). Basic 2D/3D/fallback markers are remake presentation,
 not a claim of native particles or map-model fidelity.
 
+### 战线推进者 (Regulation)
+
+The first attack after a block uses `PowerHit.atk` before DEF. The separate `DmgUp.sheltr_atk_scale` applies
+only to targets carrying `trap_sheltr_mode_0[effect]` (see `enemy_chghmr_t` and [PRTS](https://prts.wiki/w/战线推进者)).
+[ASSUMED] The official pools contain no such cover. Custom cover is outside this kit.
+
 ### Regulation Sarkaz death replacements
 
 Child soldiers / mechanics and both bombardiers now register their data-defined death summons; the bone defender

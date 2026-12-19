@@ -955,6 +955,9 @@ internal error and returns 0 on every Battle entry point.
 native class in object requests. `attackId` groups instances belonging to one attack; use `forceAttack` when the
 mechanism requires an entire attack, with attack hooks, ammunition and attack SP.
 
+战线推进者 (`enemy_1406_chghmr`) applies `1 + PowerHit.atk` to the first attack's amount before DEF.
+An operator blocking it does not qualify for the separate `sheltr_atk_scale` multiplier.
+
 Amounts include the caller's authored attack scale. `calculation: 'base'` (default) runs source and target
 calculation; `precomputed` skips source calculation but retains target calculation and DEF/RES; `resolved` skips
 calculation events and DEF/RES. Precomputed does not mean source-less, undodgeable or immune to target effects.
