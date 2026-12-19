@@ -968,6 +968,8 @@ Within injury processing, priority precedes actual Buff acquisition order. Cance
 resource consumption but qualifying `observeInjury` callbacks can still run. HP loss bypasses ordinary damage
 stages; gauge intake has its own pipeline.
 
+泡泡 checks the damage source with `canHitFly` for the ATK debuff. Her basic attack stays ground-only.
+
 Final HP handling includes special-HP mapping, `fatal` prevention, statistics, `hpChanged` for nonzero HP loss,
 `modifierApplied`/`damageApplied` for positive ordinary damage, legacy `damaged`, hurt-SP and death handling.
 `amount` and `hpRemoved` are different quantities: a positive damage instance can remove zero HP under special

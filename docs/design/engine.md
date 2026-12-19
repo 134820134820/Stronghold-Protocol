@@ -525,6 +525,11 @@ A caster facing out of the field lands the unit on his own tile (tested in-game)
 redeployment, a special unit retained by the previous cast counts for 视界 until that cast expires.
 [PRTS skill and module notes](https://m.prts.wiki/w/引星棘刺)
 
+### 泡泡 — 尖刺盾
+
+`bubble_t_1` verifies the modifier source with `targetMotion: ALL`. Stealth and untargetability
+still prevent the debuff. The direct counter on S2 uses its own rules.
+
 ### Regulation Nymph fear garrison
 
 The enemy-status garrison event reads `check_ab_flag`: 16 means freeze, 33 means fear. Regulation Nymph's
