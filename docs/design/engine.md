@@ -525,6 +525,11 @@ A caster facing out of the field lands the unit on his own tile (tested in-game)
 redeployment, a special unit retained by the previous cast counts for 视界 until that cast expires.
 [PRTS skill and module notes](https://m.prts.wiki/w/引星棘刺)
 
+### 折桠 — 简易包扎
+
+`branch_t_1` sets `_ignoreHealFree` on `HealViaMaxHpRatio` at `ON_SKILL_FINISH`.
+The exception belongs to this talent. Other self-heals still check `healFree`.
+
 ### Regulation Nymph fear garrison
 
 The enemy-status garrison event reads `check_ab_flag`: 16 means freeze, 33 means fear. Regulation Nymph's
