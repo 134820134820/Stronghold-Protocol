@@ -250,9 +250,9 @@
       "bossHpLeft": null,
       "rngDraws": 72,
       "errors": {"count":0,"kinds":[]},
-      "players": {"p1":{"killed":0,"total":104,"perfect":false,"leaks":104,"leaksUncounted":0,"coins":0,"dmg":20286,"bossDmg":0,"heal":6256,"deaths":7,"layerGains":{}}},
+      "players": {"p1":{"killed":0,"total":104,"perfect":false,"leaks":104,"leaksUncounted":0,"coins":0,"dmg":20804,"bossDmg":0,"heal":6256,"deaths":7,"layerGains":{}}},
       "units": [
-        ["p1",1,"op","chess_char_6_19_a",2,null,0,0,112,0,20286,8078,0,62,0],
+        ["p1",1,"op","chess_char_6_19_a",2,null,0,0,112,0,20804,8078,0,62,0],
         ["p1",2,"op","chess_char_6_20_a",2,null,1224,1,5,0,0,6256,6256,11,1],
         ["-","~1","device","trap_1105_accrate",null,null,100,1,1,0,0,0,0,0,null],
         ["-","~2","device","trap_1105_accrate",null,null,100,1,2,0,0,0,0,0,null],
@@ -261,7 +261,7 @@
       "enemies": {
         "enemy_10122_uacann_2": [1,0,1,6256,0],
         "enemy_10124_uashld_2": [1,0,1,0,0],
-        "enemy_10127_rkmbst_2": [1,0,1,1154,0],
+        "enemy_10127_rkmbst_2": [1,0,1,1154,518],
         "enemy_10138_xdsnow": [1,0,1,0,638],
         "enemy_10141_xdpeng_2": [1,0,1,0,638],
         "enemy_10144_xdelk_2": [1,0,1,0,0],
@@ -272,9 +272,9 @@
         "enemy_1387_winshd": [30,0,30,4616,1271]
       },
       "hooks": [1,115,5884,107,107,179,179,18,7,111,1,8,0,2644,29,7,104,104,1,7,0,0,0],
-      "events": {"atk":106,"deploy":8,"die":7,"dmg":148,"engage":1,"fx":31,"heal":15,"leak":104,"rate":1,"skill":16,"spawn":109,"status":58},
+      "events": {"atk":106,"deploy":8,"die":7,"dmg":150,"engage":1,"fx":31,"heal":15,"leak":104,"rate":1,"skill":16,"spawn":109,"status":58},
       "fx": {"appear":5,"disappear":5,"displace":9,"explode":6,"zone":6},
-      "snaps": "731a3551 4fdb4c4d f040cfff 2c30af60 1d4f0652 7a0b31d0 42fd4691 df22aa5c eaf30955 f391dfd7 640eedd3 478ff73f 941e90c0 98a26e9d 820de0ee a3446331 85211004 96a8f579 ea6a78e0 480612ab"
+      "snaps": "731a3551 948bbd40 5123274e eb52e014 7ad5e725 3d1d28bd 97e0ef7c afe6d71d 1a0bb4e0 8a67128e 30e3718a cd5c3202 254372d1 82b94770 b55e0e6b c3f0ca64 a6ffa9e5 291dce94 aff5a8c5 c7da81c2"
     },
     "standin-06": {
       "about": "elite band 5 as stand-ins: chess_char_4_17_b→char_610_acfend chess_char_3_12_b→char_608_acpion chess_char_4_09_b→char_617_sharp2 chess_char_3_05_b→char_601_cguard chess_char_3_18_b→char_609_acguad chess_char_4_04_b→char_607_cspec chess_char_4_07_b→char_601_cguard chess_char_4_16_b→char_615_acspec chess_char_3_01_b→char_603_csnipe chess_char_3_04_b→char_605_cmedic chess_char_4_02_b→char_611_acnipe chess_char_4_13_b→char_614_acsupo",

@@ -324,6 +324,12 @@ applicable multiplier, with the personal bonus belonging to its source.
 凯尔希·思衡托 S2 uses its mixed attack/heal target condition for automatic activation: either an injured, healable ally
 or a selectable enemy in its expanded running range; operation cooldown and other controls still apply (§28.10).
 
+### 异质裂兽·α (M0)
+
+Only physical hits from 矿工游击队 consume its special barrier (`rkmbst_m0_t[shield]`, [PRTS](https://prts.wiki/w/异质裂兽·α)).
+Other sources deal half physical and arts damage and full true damage. [ASSUMED] The official pools have no
+miners bearing `enemy_mcreep_self_mark`, so the kit omits the barrier and the transition on its depletion.
+
 ### Enemy passengers (§32.14.4, #564)
 
 伊利昂的木驮兽 / “越长尘” load up to 5 / 4 non-leader, non-machine ground enemy units within 0.5 tiles

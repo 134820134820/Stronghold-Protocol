@@ -964,6 +964,9 @@ HP damage follows guards (including sleep/selectability), legacy `hit`, permitte
 calculation, `damageOutput`, `damageBeforeApply`, `damageApplying`, the mode hit-limit check, ordered injury
 processing, `hpDamage`/transfer reservations, then final HP bookkeeping. The hit-limit position is [ASSUMED].
 A `hit` listener may still cancel or mutate the descriptor; an early cancellation does not enter later injury.
+异质裂兽·α uses `physTakenMul` and `artsTakenMul` for `M0Shield.damage_resistance`. A generic `shield`
+would absorb operator hits even though the special barrier requires a miner as its source.
+
 Within injury processing, priority precedes actual Buff acquisition order. Cancellation stops later defense
 resource consumption but qualifying `observeInjury` callbacks can still run. HP loss bypasses ordinary damage
 stages; gauge intake has its own pipeline.

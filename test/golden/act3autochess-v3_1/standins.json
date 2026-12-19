@@ -360,7 +360,7 @@
         "enemy_10122_uacann_2": [1,0,1,4667,3084],
         "enemy_10123_uareap": [1,0,1,1839,2161],
         "enemy_10124_uashld_2": [1,0,1,46,2727],
-        "enemy_10127_rkmbst_2": [1,0,1,0,0],
+        "enemy_10127_rkmbst_2": [1,0,1,0,1540],
         "enemy_10138_xdsnow": [1,0,1,0,1260],
         "enemy_10141_xdpeng_2": [1,0,1,0,1050],
         "enemy_1166_dusbr_2": [45,0,45,6781,121789],
@@ -368,9 +368,9 @@
         "enemy_1172_dugago": [18,0,18,3432,50105]
       },
       "hooks": [1,151,6194,446,446,2607,2607,708,22,144,7,12,0,12851,993,25,122,122,1,63,0,0,0],
-      "events": {"atk":484,"deploy":26,"die":22,"dmg":2554,"engage":12,"fx":41,"leak":122,"rate":140,"skill":25,"spawn":137,"status":461},
+      "events": {"atk":484,"deploy":26,"die":22,"dmg":2576,"engage":12,"fx":41,"leak":122,"rate":140,"skill":25,"spawn":137,"status":461},
       "fx": {"displace":16,"dodge":2,"explode":7,"sp":1,"telegraph":1,"undying":7,"zone":7},
-      "snaps": "8ee999ab e4871762 db74133c 4607c6be 392ce4f8 73312932 b1ce0529 5751b610 b4f5ce72 75e416c9 071e365a bc8cb991 a38c3e69 2aedb3e6 5cad748d 606ca8f0 2683ba37 a3ff8a24 f5db7737 348b024f c65d0b9f"
+      "snaps": "8ee999ab e4871762 db74133c 3d1f6694 3a3f849e 5b863627 fabefa04 7fee2759 c2cac023 ed97973c 368464d3 08c8ff08 e89ec8b4 428ecbcf 4f936df8 e11ff399 5037e35e 892e1d29 8b028746 31cd245e 1e333d4e"
     },
     "standin-06": {
       "about": "normal band 6 as stand-ins: chess_char_6_20_a→char_610_acfend chess_char_6_19_a→char_608_acpion chess_char_6_13_a→char_609_acguad chess_char_6_14_a→char_609_acguad chess_char_6_16_a→char_609_acguad chess_char_6_17_a→char_612_accast chess_char_6_18_a→char_611_acnipe",

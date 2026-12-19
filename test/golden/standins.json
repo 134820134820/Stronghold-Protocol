@@ -262,14 +262,14 @@
       "rngDraws": 263,
       "errors": {"count":0,"kinds":[]},
       "players": {
-        "p1": {"killed":7,"total":104,"perfect":false,"leaks":97,"leaksUncounted":0,"coins":0,"dmg":453496,"bossDmg":0,"heal":451,"deaths":21,"layerGains":{"raidShip":3}}
+        "p1": {"killed":7,"total":104,"perfect":false,"leaks":97,"leaksUncounted":0,"coins":0,"dmg":456933,"bossDmg":0,"heal":451,"deaths":21,"layerGains":{"raidShip":3}}
       },
       "units": [
         ["p1",1,"op","chess_char_6_17_a",2,null,0,0,129,1,103123,9556,0,49,1],
         ["p1",2,"op","chess_char_6_13_a",2,null,1154,1,135,1,25526,9232,0,86,0],
-        ["p1",3,"op","chess_char_6_19_a",2,null,1154,1,134,2,33513,8078,0,156,0],
+        ["p1",3,"op","chess_char_6_19_a",2,null,1154,1,134,2,33881,8078,0,156,0],
         ["p1",4,"op","chess_char_6_12_a",2,null,671.78,1,7,3,151522,975,0,85,2],
-        ["p1",5,"op","chess_char_6_15_a",2,null,0,0,133,0,52128,4965,0,115,2],
+        ["p1",5,"op","chess_char_6_15_a",2,null,0,0,133,0,55196,4965,0,115,2],
         ["p1",6,"op","chess_char_6_18_a",2,null,1372,1,85,0,87684,1372,0,49,2],
         ["p1",7,"op","chess_char_6_20_a",2,null,1224,1,4,0,0,451,451,1,1],
         ["-","~1","device","trap_1105_accrate",null,null,100,1,1,0,0,0,0,0,null],
@@ -279,7 +279,7 @@
       "enemies": {
         "enemy_10122_uacann_2": [1,0,1,7356,13332],
         "enemy_10124_uashld_2": [1,0,1,0,5764],
-        "enemy_10127_rkmbst_2": [1,0,1,0,0],
+        "enemy_10127_rkmbst_2": [1,0,1,0,3437],
         "enemy_10138_xdsnow": [1,0,1,0,638],
         "enemy_10141_xdpeng_2": [1,0,1,1091,638],
         "enemy_10144_xdelk_2": [1,0,1,0,42],
@@ -290,9 +290,9 @@
         "enemy_1387_winshd": [30,0,30,17438,158773]
       },
       "hooks": [1,135,6537,644,644,1041,1041,2,28,127,8,23,0,14879,3152,26,104,97,1,28,1,0,0],
-      "events": {"atk":678,"deploy":28,"die":30,"dmg":946,"engage":6,"fx":67,"heal":1,"layer":1,"leak":97,"rate":36,"skill":50,"spawn":114,"status":565},
+      "events": {"atk":678,"deploy":28,"die":30,"dmg":959,"engage":6,"fx":67,"heal":1,"layer":1,"leak":97,"rate":36,"skill":50,"spawn":114,"status":565},
       "fx": {"aoe":6,"appear":5,"blink":2,"camouflage":1,"disappear":5,"displace":19,"dodge":2,"dp":2,"explode":7,"garrison":1,"garrisonGrant":2,"slash":8,"zone":7},
-      "snaps": "080604b3 3ebf13ce 5534b1d4 1ddf6dce 6a8c9124 57cc5d33 6e4cb845 c070b0da 3f7fc955 d5770a8f ac661f29 bf978a4a d4bc1205 59d822e7 bbbfee49 8a7375d6 b99b7d7d 0caaf064 956112a2 a455c6c9 736c41e3 d6afd91f"
+      "snaps": "080604b3 1455d327 ff1e3d9e cef9c7bb acf9a980 a4259217 084bded1 fb4907e6 a05576b1 fb59a2eb 93670d25 0582dd9e a27c1ff1 6179decb 9efa395d f9655f42 a939aaa1 c8b73608 9706dd86 3167b895 24ccc15f a0cc50eb"
     },
     "standin-06": {
       "about": "elite band 5 as stand-ins: chess_char_3_12_b→char_608_acpion chess_char_4_09_b→char_617_sharp2 chess_char_3_05_b→char_601_cguard chess_char_3_18_b→char_609_acguad chess_char_4_04_b→char_607_cspec chess_char_4_07_b→char_601_cguard chess_char_4_16_b→char_615_acspec chess_char_3_01_b→char_603_csnipe chess_char_3_04_b→char_605_cmedic chess_char_3_21_b→char_611_acnipe chess_char_4_02_b→char_611_acnipe chess_char_4_13_b→char_614_acsupo",
