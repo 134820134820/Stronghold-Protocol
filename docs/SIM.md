@@ -732,6 +732,9 @@ each own copy of an item installs under its own buff keys (`items/battle.js inst
 further copy `item:<id>#n`), so two advanced 源石溶剂 on one operator give ATK +60 % + 60 % and drain 120 HP/s (#902,
 §37.48 [ASSUMED]: no source says equal copies do not stack); a lent copy keeps `item:<id>@lend`.
 
+Both 耶拉 kits compare the lowland count in attack range to `cnt` with a strict `>` on deployment.
+At equality the talent uses `atk`.
+
 ---
 
 ## 3. Buffs, mods, statuses

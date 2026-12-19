@@ -525,6 +525,11 @@ A caster facing out of the field lands the unit on his own tile (tested in-game)
 redeployment, a special unit retained by the previous cast counts for 视界 until that cast expires.
 [PRTS skill and module notes](https://m.prts.wiki/w/引星棘刺)
 
+### 耶拉 — 低眉
+
+`kjera_t_1` uses `CheckTileTypeCntInAttackRange` with `LOWLAND` and `GT`.
+Only a count above `cnt` selects `kjera_t_1[high].atk`. The two kits read the bonuses from their own records.
+
 ### Regulation Nymph fear garrison
 
 The enemy-status garrison event reads `check_ab_flag`: 16 means freeze, 33 means fear. Regulation Nymph's

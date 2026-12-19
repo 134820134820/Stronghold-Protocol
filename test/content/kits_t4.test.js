@@ -126,7 +126,7 @@ test('莫斯提马 S3: ripple hits every enemy in range, ATK +90 %, knock-back; 
   checkInvariants(h.b);
 });
 
-test('耶拉 S2: two drones ramp independently on two targets, ATK up; 低眉 +16 % with ground tiles; cold procs', () => {
+test('耶拉 S2: two drones ramp independently on two targets, ATK up; 低眉 higher bonus with more than two ground tiles; cold procs', () => {
   const id = 'chess_char_4_03_a', bb = D(id).skill.bb, t0 = D(id).talents[0].bb, tr = D(id).traitBb;
   const h = makeBattle({ defs: { enemies: { enemy_dummy: dummy() } }, units: [{ chessId: id, row: 10, col: 3 }], timeLimit: 120, hooks: ['damaged', 'statusApplied'], captureNoisy: true, seed: 11 });
   h.step();
