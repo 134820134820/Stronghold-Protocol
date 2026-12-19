@@ -525,6 +525,11 @@ A caster facing out of the field lands the unit on his own tile (tested in-game)
 redeployment, a special unit retained by the previous cast counts for 视界 until that cast expires.
 [PRTS skill and module notes](https://m.prts.wiki/w/引星棘刺)
 
+### 艾丝黛尔 — 自愈能力
+
+The `HealViaMaxHpRatio` node in `estell_t_1` sets `_ignoreHealFree` at `ON_OWNER_KILLED`.
+Only the heal from a nearby death opts in. The healing restriction on 舍身突击 is unchanged.
+
 ### Regulation Nymph fear garrison
 
 The enemy-status garrison event reads `check_ab_flag`: 16 means freeze, 33 means fear. Regulation Nymph's
